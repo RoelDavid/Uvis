@@ -1,5 +1,4 @@
 import React from "react";
-import './nav.css';
 import navLogo from '../Assets/Uvis-logo.png';
 
 export default function Nav() {
@@ -11,9 +10,9 @@ export default function Nav() {
             <img src={navLogo} alt="Logo" />
           </div>
           <div className="nav-links">
-            <a href="#">Services</a>
-            <a href="#">About Me</a>
-            <a href="#">Contact</a>
+            <a href="/">Services</a>
+            <a href="/">About Me</a>
+            <a href="/contact">Contact</a>
           </div>
         </nav>
       </div>
