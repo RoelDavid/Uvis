@@ -5,7 +5,7 @@ export default function Services() {
   return (
     <div className="container">
       <div className="row">
-        <section className="services">
+        <section id="services">
           <h1>Services</h1>
           <div className="services-list">
             <div className="service">
@@ -17,7 +17,7 @@ export default function Services() {
                 </p>
               </div>
               <div className="service-img service-half">
-                <img src={foto} />
+                <img src={foto} alt="Uvis logo" />
               </div>
             </div>
             <div className="service">

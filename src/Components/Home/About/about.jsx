@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import Uvis from "../../Assets/Uvis.jpg"
+import { Link } from "react-router-dom";
 
 export default function About() {
   const [lang, setLang] = useState("eng");
@@ -15,9 +16,9 @@ export default function About() {
   return (
     <div className="container">
       <div className="row">
-        <section className="about-me">
+        <section id="about-me">
           <div className="about-me--header">
-            <h1>About Me</h1>
+            <h1>{lang === "eng" ? ("About Me") : ("Acerca de Mí")}</h1>
           </div>
           <div className="about-me--content">
             <img src={Uvis} alt="About Me" />
@@ -37,9 +38,15 @@ export default function About() {
                   welcoming.
                 </p>
               ) : (
-                <p>texto en construcción</p>
+                <p>
+                  Soy una profesional de la limpieza con más de 20 años de
+                  experiencia en el sector. Me especializo en la limpieza
+                  residencial y comercial, ofreciendo servicios de alta calidad
+                  a mis clientes. Mi objetivo es garantizar que cada espacio que
+                  limpio quede impecable y acogedor.
+                </p>
               )}
-              <a href="/contact">Contact</a>
+              <Link to="/contact">Contact</Link>
             </div>
           </div>
         </section>

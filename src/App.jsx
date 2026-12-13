@@ -3,6 +3,7 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Nav from './Components/Nav/nav';
 import Home from './Pages/Home/home';
 import Footer from './Components/Footer/footer';
+import ContactBtn from './Components/Contact/contactbtn';
 import Contact from './Pages/Contact/contact';
 
 function App() {
@@ -13,6 +14,7 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/contact" element={<Contact />} />
         </Routes>
+        <ContactBtn />
         <Footer />
       </Router>
   );

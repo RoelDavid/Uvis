@@ -2,7 +2,7 @@
 
 html {
   color: #000;
-  scroll-behavior: smooth !important;
+  scroll-behavior: smooth;
 }
 
 a {
@@ -54,7 +54,7 @@ button:active {
 
 /* NAV */
 
-Nav {
+nav {
   background-color: #c0e8ff;
   display: flex;
   justify-content: space-between;
@@ -117,11 +117,11 @@ max-width: 50%;
 border-radius: 10px;
 box-shadow: 0 0 10px #023047;
 cursor: not-allowed;
+transition: all 300ms ease;
 }
 
 .about-me--content img:hover {
-  transform: scale(1.05);
-  transition: all 300ms ease;  
+  transform: scale(1.05); 
 }
 
 .about-me--info {
@@ -154,6 +154,12 @@ footer p {
   background: none;
 }
 
+footer a:hover {
+  background: none;
+  color: #fff;
+  transform: scale(1.1);
+}
+
 footer a img {
   width: 120px;
   margin-top: 20px;
@@ -182,7 +188,9 @@ footer a img:active {
 }
 
 .service-img img {
-  max-width: 100%;
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
 }
 
 .service-half {
@@ -201,7 +209,8 @@ footer a img:active {
   align-items: center;
 }
 
-.message h1, p {
+.message h1, 
+.message p {
   text-align: center;
 }
 
@@ -215,14 +224,48 @@ footer a img:active {
   text-align: center;
 }
 
+/* sticky-button */
+.sticky-button {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 0;
+  box-shadow: 0 0 10px #023047;
+}
+
+.sticky-button img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
 /* MEDIA */
 
 @media (max-width:545px) {
+nav {
+  gap: 15px;
+  margin: 10px;
+  padding: 15px;
+}
 .nav-links {
   flex-direction: column;
   gap: 5px;
 }
 .about-me--content {
   flex-direction: column;
+}
+.about-me--info {
+  max-width: 100%;
+}
+.about-me--content img{
+  max-width: 70%;
 }
 }
