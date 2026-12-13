@@ -8,6 +8,7 @@ export default function Footer() {
         <img src={footerLogo} alt="Logo" />
       </a>
       <p>&copy; 2026 All rights reserved.</p>
+      <p>Website made by Roel D. Napoles</p>
     </footer>
   );
 }

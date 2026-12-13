@@ -2,26 +2,28 @@ import React from "react";
 import servicesData from "../../../Data/ServicesData/services.js";
 
 export default function Services() {
+  const lang = localStorage.getItem("language") || "eng";
+
   return (
     <div className="container">
       <div className="row">
         <section id="services">
-          <h1>Services</h1>
+          <h1>{lang === "eng" ? "Services" : "Servicios"}</h1>
           <div className="services-list">
             {servicesData.map((service) => (
-              <>
-                <h2>{service.title}</h2>
+              <React.Fragment key={service.id}>
+                <h2>{service[lang].title}</h2>
                 <div
                   className="service"
                   key={service.id}
-                  style={{ backgroundImage: `url(${service.imgafter})` }}
+                  style={{ backgroundImage: `url(${service[lang].imgafter})` }}
                 >
                   <div className="service-info">
-                    <h2>{service.title}</h2>
-                    <p>{service.text}</p>
+                    <h2>{service[lang].title}</h2>
+                    <p>{service[lang].text}</p>
                   </div>
                 </div>
-              </>
+              </React.Fragment>
             ))}
           </div>
         </section>

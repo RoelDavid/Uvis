@@ -3,14 +3,14 @@ import Uvis from "../../Assets/Uvis.jpg"
 import { Link } from "react-router-dom";
 
 export default function About() {
-  const [lang, setLang] = useState("eng");
+  const [lang, setLang] = useState(
+    () => localStorage.getItem("language") || "eng",
+  );
 
   function manageLanguage() {
-    if (lang === "eng") {
-      setLang("esp");
-    } else if (lang === "esp") {
-      setLang("eng");
-    }
+    const newLang = lang === "eng" ? "esp" : "eng";
+    setLang(newLang);
+    localStorage.setItem("language", newLang);
   }
 
   return (
@@ -18,7 +18,7 @@ export default function About() {
       <div className="row">
         <section id="about-me">
           <div className="about-me--header">
-            <h1>{lang === "eng" ? ("About Me") : ("Acerca de Mí")}</h1>
+            <h1>{lang === "eng" ? "About Me" : "Acerca de Mí"}</h1>
           </div>
           <div className="about-me--content">
             <img src={Uvis} alt="About Me" />
@@ -31,22 +31,16 @@ export default function About() {
               {lang === "eng" ? <h2>Hi, I'm Uvis</h2> : <h2>Hola, soy Uvis</h2>}
               {lang === "eng" ? (
                 <p>
-                  I am a professional cleaner with over 20 years of experience
-                  in the industry. I specialize in residential and commercial
-                  cleaning, providing top-notch services to my clients. My goal
-                  is to ensure that every space I clean is spotless and
-                  welcoming.
+                  Together with my husband Oscar, we are cleaning and construction professionals with over 20 years of experience in the industry. We specialize in residential and commercial services, offering high-quality services to our clients. Our goal is to ensure that every space is spotless and welcoming.
                 </p>
               ) : (
                 <p>
-                  Soy una profesional de la limpieza con más de 20 años de
-                  experiencia en el sector. Me especializo en la limpieza
-                  residencial y comercial, ofreciendo servicios de alta calidad
-                  a mis clientes. Mi objetivo es garantizar que cada espacio que
-                  limpio quede impecable y acogedor.
+                  Y junto a mi esposo Oscar somos profesionales de la limpieza y la construcción con más de 20 años de experiencia en el sector. Nos especializamos en el ámbito residencial y comercial, ofreciendo servicios de alta calidad a nuestros clientes. El objetivo es garantizar que cada espacio quede impecable y acogedor.
                 </p>
               )}
-              <Link to="/contact">Contact</Link>
+              <Link to="/contact">
+                {lang === "eng" ? "Contact" : "Contacto"}
+              </Link>
             </div>
           </div>
         </section>
