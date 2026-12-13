@@ -1,5 +1,5 @@
 import React from "react";
-import foto from "../../Assets/Uvis-logo.png";
+import servicesData from "../../../Data/ServicesData/services.js";
 
 export default function Services() {
   return (
@@ -8,42 +8,21 @@ export default function Services() {
         <section id="services">
           <h1>Services</h1>
           <div className="services-list">
-            <div className="service">
-              <div className="service-info service-half">
-                <h2>Service</h2>
-                <p>
-                  Text Text Text Text Text Text Text Text Text Text Text Text
-                  Text Text Text Text!
-                </p>
-              </div>
-              <div className="service-img service-half">
-                <img src={foto} alt="Uvis logo" />
-              </div>
-            </div>
-            <div className="service">
-              <div className="service-info service-half">
-                <h2>Service</h2>
-                <p>
-                  Text Text Text Text Text Text Text Text Text Text Text Text
-                  Text Text Text Text!
-                </p>
-              </div>
-              <div className="service-img service-half">
-                <img src={foto} />
-              </div>
-            </div>
-            <div className="service">
-              <div className="service-info service-half">
-                <h2>Service</h2>
-                <p>
-                  Text Text Text Text Text Text Text Text Text Text Text Text
-                  Text Text Text Text!
-                </p>
-              </div>
-              <div className="service-img service-half">
-                <img src={foto} />
-              </div>
-            </div>
+            {servicesData.map((service) => (
+              <>
+                <h2>{service.title}</h2>
+                <div
+                  className="service"
+                  key={service.id}
+                  style={{ backgroundImage: `url(${service.imgafter})` }}
+                >
+                  <div className="service-info">
+                    <h2>{service.title}</h2>
+                    <p>{service.text}</p>
+                  </div>
+                </div>
+              </>
+            ))}
           </div>
         </section>
       </div>
