@@ -259,6 +259,36 @@ footer a img:active {
   color: #000;
 }
 
+/* FEATURES */
+
+.feature-list {
+  display: flex;
+  justify-content: left;
+  flex-direction: row;
+  flex-wrap: wrap;
+  margin-left: 10px;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  margin: 10px;
+  gap: 10px;
+}
+
+.feature img {
+  display: flex;
+  width: 150px;
+  height: 150px;
+}
+
+.feature-info,
+.feature-info h3 {
+  text-align: left;
+}
+
 /* CONTACT */
 
 .contact {
@@ -330,5 +360,10 @@ nav {
 
 .about-me--content img{
   max-width: 70%;
+}
+
+.feature img {
+  width: 80px;
+  height: 80px;
 }
 }

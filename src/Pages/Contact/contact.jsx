@@ -1,7 +1,9 @@
 import React from "react";
+import { useLanguage } from "../../Data/Language/language";
 
 export default function Contact() {
-  const lang = localStorage.getItem("language") || "eng";
+  const { lang } = useLanguage();
+
   return (
     <div className="container">
       <div className="row">

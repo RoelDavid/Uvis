@@ -5,9 +5,11 @@ import Home from './Pages/Home/home';
 import Footer from './Components/Footer/footer';
 import ContactBtn from './Components/Contact/contactbtn';
 import Contact from './Pages/Contact/contact';
+import { LanguageProvider } from './Data/Language/language';
 
 function App() {
   return (
+    <LanguageProvider>
       <Router>
         <Nav />
         <Routes>
@@ -17,6 +19,7 @@ function App() {
         <ContactBtn />
         <Footer />
       </Router>
+    </LanguageProvider>
   );
 }
 

@@ -1,8 +1,9 @@
 import React from "react";
 import servicesData from "../../../Data/ServicesData/services.js";
+import { useLanguage } from "../../../Data/Language/language.jsx";
 
 export default function Services() {
-  const lang = localStorage.getItem("language") || "eng";
+  const { lang } = useLanguage();
 
   return (
     <div className="container">
