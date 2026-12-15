@@ -1,5 +1,4 @@
 import React from 'react'
-import img from "../../Assets/Uvis.jpg"
 import featuresData from '../../../Data/FeaturesData/features.js';
 import { useLanguage } from '../../../Data/Language/language.jsx';
 
@@ -14,12 +13,13 @@ export default function Features() {
           <div className="feature-list">
             {featuresData.map((elem, id) => (
               <div className="feature" key={elem.id}>
-              <img src={elem.img} />
-              <div className="feature-info">
-                <h3>{elem[lang].title}</h3>
-                <p>{elem[lang].text}</p>
+                <img src={elem.img} alt="Professional cleaning service"/>
+                <div className="feature-info">
+                  <h3>{elem[lang].title}</h3>
+                  <p>{elem[lang].text}</p>
+                </div>
               </div>
-            </div>))}
+            ))}
           </div>
         </section>
       </div>
