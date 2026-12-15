@@ -5,6 +5,7 @@ import Home from './Pages/Home/home';
 import Footer from './Components/Footer/footer';
 import ContactBtn from './Components/Contact/contactbtn';
 import Contact from './Pages/Contact/contact';
+import Service from "./Pages/Service/service";
 import { LanguageProvider } from './Data/Language/language';
 
 function App() {
@@ -15,6 +16,7 @@ function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path='/service/:id' element={<Service />}/>
         </Routes>
         <ContactBtn />
         <Footer />

@@ -17,8 +17,13 @@ export default function Contact() {
             </p>
           </div>
           <div className="contact-info">
-            <span className="phone">{lang === "eng" ? "Phone Number" : "Numero de Telefono"}: +1888888888</span>
-            <span className="email">Email: hello@hello.com</span>
+            <span className="phone">
+              {lang === "eng" ? "Phone Number" : "Numero de Telefono"}: +1
+              561-607-0748
+            </span>
+            <span className="email">
+              Email: uviscleaningsolutions@gmail.com
+            </span>
           </div>
         </section>
       </div>

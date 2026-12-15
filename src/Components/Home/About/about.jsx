@@ -11,7 +11,7 @@ export default function About() {
       <div className="row">
         <section id="about-me">
           <div className="about-me--header">
-            <h1>{lang === "eng" ? "About Me" : "Acerca de Mí"}</h1>
+            <h1>{lang === "eng" ? "About Us" : "Acerca de Nosotros"}</h1>
           </div>
           <div className="about-me--content">
             <img src={Uvis} alt="About Me" />

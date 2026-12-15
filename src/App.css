@@ -218,7 +218,7 @@ footer a img:active {
   background: inherit;
   transition: all 300ms ease;
   z-index: 1;
-  transition-delay: 2s;
+  transition-delay: 1s;
 }
 
 .service:hover::before {
@@ -257,6 +257,30 @@ footer a img:active {
 .service-info p {
   font-size: 24px;
   color: #000;
+}
+
+.service-info button {
+  margin: 0 auto;
+  width: 120px;
+}
+
+.before-after {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.info-half  {
+  width: 50%;
+  height: auto;
+  margin: 10px;
+  gap: 20px;
+}
+
+.info-half img {
+  width: 100%;
+  height: auto;
+  min-width: 250px;
 }
 
 /* FEATURES */
@@ -360,6 +384,18 @@ nav {
 
 .about-me--content img{
   max-width: 70%;
+}
+
+.service-info p {
+  font-size: 18px;
+}
+
+.before-after {
+  flex-direction: column;
+}
+
+.info-half {
+  width: 100%;
 }
 
 .feature img {
