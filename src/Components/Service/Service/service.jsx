@@ -12,7 +12,8 @@ export default function ServiceComp() {
     <div className="container">
       <div className="row">
         <section id="service-expanded">
-          <div className="before-after" key={data.id}>
+          <h1>{data[lang]?.title}</h1>
+          <div className="before-after">
             <div className="info-half">
               <h2>{lang === "eng" ? "Before" : "Antes"}</h2>
               <img src={data.imgbefore} alt="before" />
@@ -22,6 +23,7 @@ export default function ServiceComp() {
               <img src={data.imgafter} alt="after" />
             </div>
           </div>
+          <p>{data[lang]?.text}</p>
         </section>
       </div>
     </div>
