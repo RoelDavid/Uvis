@@ -7,6 +7,7 @@ import ContactBtn from './Components/Contact/contactbtn';
 import Contact from './Pages/Contact/contact';
 import Service from "./Pages/Service/service";
 import { LanguageProvider } from './Data/Language/language';
+import ShareButton from './Components/Share/share';
 
 function App() {
   return (
@@ -18,6 +19,7 @@ function App() {
           <Route path="/contact" element={<Contact />} />
           <Route path='/service/:id' element={<Service />}/>
         </Routes>
+        <ShareButton />
         <ContactBtn />
         <Footer />
       </Router>

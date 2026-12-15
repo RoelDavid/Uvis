@@ -360,6 +360,23 @@ footer a img:active {
   border-radius: 50%;
 }
 
+.share-btn {
+  position: sticky;
+  position: fixed;
+  bottom: 100px;
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 0;
+  box-shadow: 0 0 10px #023047;
+  z-index: 1000;
+}
+
 /* MEDIA */
 
 @media (max-width:545px) {
