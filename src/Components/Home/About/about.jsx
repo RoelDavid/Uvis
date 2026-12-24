@@ -14,10 +14,16 @@ export default function About() {
             <h1>{lang === "eng" ? "About Us" : "Acerca de Nosotros"}</h1>
           </div>
           <div className="about-me--content">
-            <img src={Uvis} alt="About Me" />
+            <img
+              src={Uvis}
+              alt={
+                lang === "eng"
+                  ? "Uvis, founder of Uvis Cleaning Solutions"
+                  : "Uvis, fundadora de Uvis Cleaning Solutions"
+              }
+            />
             <div className="about-me--info">
-              <div className="languages">
-              </div>
+              <div className="languages"></div>
               {lang === "eng" ? <h2>Hi, I'm Uvis</h2> : <h2>Hola, soy Uvis</h2>}
               {lang === "eng" ? (
                 <p>

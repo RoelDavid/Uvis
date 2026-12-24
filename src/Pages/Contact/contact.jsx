@@ -18,7 +18,7 @@ export default function Contact() {
           </div>
           <div className="contact-info">
             <span className="phone">
-              {lang === "eng" ? "Phone Number" : "Numero de Telefono"}: +1
+              {lang === "eng" ? "Phone Number" : "Número de teléfono"}: +1
               561-607-0748
             </span>
             <span className="email">
