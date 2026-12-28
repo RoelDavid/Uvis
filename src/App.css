@@ -336,6 +336,66 @@ footer a img:active {
   text-align: center;
 }
 
+
+/* CONTACT CARDS */
+
+.contact-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+  width: 100%;
+  max-width: 900px;
+  margin: 30px auto;
+}
+
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+  padding: 30px 20px;
+  border: 1px solid #c0e8ff;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 0 10px rgba(2, 48, 71, 0.12);
+  transition: transform 300ms ease, box-shadow 300ms ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(2, 48, 71, 0.2);
+}
+
+.contact-card h2 {
+  color: #023047;
+  font-size: 24px;
+  margin: 15px 0;
+}
+
+.contact-card p {
+  flex-grow: 1;
+  margin-bottom: 25px;
+}
+
+.contact-card a {
+  display: inline-block;
+  background: linear-gradient(to right, #87ceeb, #0066cc);
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: transform 300ms ease;
+}
+
+.contact-card a:hover {
+  background: linear-gradient(to right, #0066cc, #87ceeb);
+  color: #fff;
+  transform: scale(1.05);
+}
+
 /* sticky-button */
 .sticky-button {
   position: fixed;
@@ -419,4 +479,19 @@ nav {
   width: 80px;
   height: 80px;
 }
+
+.contact-cards {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 0 10px;
+    box-sizing: border-box;
+  }
+
+  .contact-card {
+    padding: 25px 15px;
+  }
+
+  .contact-card h2 {
+    font-size: 22px;
+  }
 }
