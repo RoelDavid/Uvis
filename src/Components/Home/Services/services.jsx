@@ -24,7 +24,14 @@ export default function Services() {
                   <div className="service-info">
                     <h2>{service[lang].title}</h2>
                     <p>{service[lang].text}</p>
-                    <button onClick={() => navigate(`/service/${service.id}`)}>{lang === "eng" ? "More" : "Ver más"}</button>
+                    <button
+                      onClick={() => {
+                        navigate(`/service/${service.id}`);
+                        window.scrollTo(0, 0);
+                      }}
+                    >
+                      {lang === "eng" ? "More" : "Ver más"}
+                    </button>
                   </div>
                 </div>
               </React.Fragment>

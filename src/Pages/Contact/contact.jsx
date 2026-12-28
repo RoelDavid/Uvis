@@ -33,7 +33,7 @@ export default function Contact() {
               </div>
 
               <div className="contact-card">
-                <h2>{lang === "eng" ? "Email Us" : "Escríbenos"}</h2>
+                <h2>Email</h2>
                 <p>
                   {lang === "eng"
                     ? "Send us your questions or request a quote."
